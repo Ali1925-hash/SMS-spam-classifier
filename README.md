@@ -31,10 +31,10 @@ In spam detection, **recall** (the ability to catch actual spam) is prioritized 
 
 | Model               | Accuracy | Precision | Recall | F1-score |
 |---------------------|----------|-----------|--------|----------|
-| Naive Bayes         | [fill in]| [fill in] | [fill in] | [fill in] |
-| Logistic Regression | [fill in]| [fill in] | [fill in] | [fill in] |
+| Naive Bayes         |    96.32%	99.09%	  73.15%	  84.17% |
+| Logistic Regression | 	96.23%	99.08%	  72.48%	  83.72% |
 
-*(Fill in your actual results after running the notebook.)*
+
 
 ## How to Run
 
@@ -78,6 +78,6 @@ The raw dataset is not included in this repository. Download it directly from th
 
 ## Author
 
-**[Your Name]**
-Final-year AI & Data Science student
-[LinkedIn](#) · [GitHub](#)
+**[Rao Ali]**
+Final-year Robotics & Intelligent System student
+[LinkedIn](rao ali) · [GitHub](#)
